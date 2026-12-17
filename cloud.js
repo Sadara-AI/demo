@@ -379,7 +379,7 @@
   if (/\/admin\/?$/.test(location.pathname)) {
     var l = document.createElement('link');
     l.rel = 'stylesheet';
-    l.href = BASE + 'admin.css?v=demo';
+    l.href = BASE + 'admin.css?v=demo2';
     document.head.appendChild(l);
     var s = document.createElement('script');
     s.src = BASE + 'admin.js?v=demo';
