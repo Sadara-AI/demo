@@ -359,22 +359,6 @@
     captchaPrepare: function () { return Promise.resolve(); }
   };
 
-  /* ---------- the demo badge: never let this be mistaken for production ---------- */
-  function badge() {
-    if (document.getElementById('sd-demo-badge')) return;
-    var el = document.createElement('div');
-    el.id = 'sd-demo-badge';
-    el.setAttribute('dir', 'rtl');
-    el.setAttribute('role', 'note');
-    el.innerHTML = '<i></i><span>نسخة تجريبية · بيانات وهمية</span>';
-    var css = document.createElement('style');
-    css.textContent = '#sd-demo-badge{position:fixed;z-index:2147483000;inset-block-end:12px;inset-inline:0;margin-inline:auto;width:fit-content;display:flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;background:rgba(18,17,16,.88);color:#F7F4EE;font:500 11.5px/1 "IBM Plex Sans Arabic",system-ui,sans-serif;letter-spacing:0;box-shadow:0 6px 20px -8px rgba(0,0,0,.5);pointer-events:none;backdrop-filter:blur(6px)}#sd-demo-badge i{width:6px;height:6px;border-radius:50%;background:#D9642E;box-shadow:0 0 0 3px rgba(217,100,46,.22)}@media (max-width:420px){#sd-demo-badge{font-size:11px;padding:6px 10px}}';
-    document.head.appendChild(css);
-    document.body.appendChild(el);
-  }
-  if (document.body) badge();
-  else document.addEventListener('DOMContentLoaded', badge);
-
   /* ---------- /admin is its own module, exactly as in production ---------- */
   if (/\/admin\/?$/.test(location.pathname)) {
     var l = document.createElement('link');

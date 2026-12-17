@@ -9,11 +9,21 @@
     <meta name="robots" content="noindex, nofollow" />
     <link rel="icon" href="/demo/favicon.svg" type="image/svg+xml" />
     <script src="/demo/gate.js"></script>
-    <link rel="stylesheet" href="/demo/fix.css?v=demo2" />
+    <link rel="stylesheet" href="/demo/fix.css?v=demo3" />
+    <style>
+      /* demo build: a slim strip in the page flow, so it is always visible and never covers content */
+      #sd-demo-bar{display:flex;align-items:center;justify-content:center;gap:7px;height:30px;padding:0 12px;
+        background:#EFE9DE;color:#57514A;border-bottom:1px solid #E3DCCF;
+        font:500 11.5px/1 'IBM Plex Sans Arabic',system-ui,sans-serif;letter-spacing:0;white-space:nowrap;overflow:hidden}
+      #sd-demo-bar i{width:6px;height:6px;border-radius:50%;background:#D9642E;flex:none}
+      #sd-demo-bar b{font-weight:600;color:#14120F}
+      @media (max-width:420px){#sd-demo-bar{font-size:11px;gap:6px}}
+    </style>
     <script type="module" crossorigin src="/demo/assets/index-DwyHch0e.js"></script>
     <link rel="stylesheet" crossorigin href="/demo/assets/index-DiDr-Sxc.css">
   </head>
   <body>
+    <div id="sd-demo-bar" role="note" dir="rtl"><i></i><b>نسخة تجريبية</b><span>·</span><span>كل الأرقام والبيانات هنا وهمية</span></div>
     <div id="root"></div>
     <script src="/demo/boot.js" defer></script>
   </body>

@@ -395,3 +395,22 @@
 /* Cloudflare Turnstile slot on the owner login; empty unless Cloudflare asks for a click */
 :where(#adm) .a-captcha { display: flex; justify-content: center; }
 :where(#adm) .a-captcha:empty { display: none; }
+
+
+/* demo build: the sessions table becomes a stacked row list on a phone, so no column is cut off */
+.a-card--flush { overflow: hidden; }
+@media (max-width: 640px) {
+  .a-table--sessions { min-width: 0; display: block; }
+  .a-table--sessions thead { display: none; }
+  .a-table--sessions tbody, .a-table--sessions tr { display: block; }
+  .a-table--sessions tr { padding: 10px 16px; border-bottom: 1px solid var(--line); }
+  .a-table--sessions tr:last-child { border-bottom: 0; }
+  .a-table--sessions td { display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    padding: 5px 0; border: 0; white-space: normal; }
+  .a-table--sessions td::before { content: attr(data-label); flex: none; color: var(--secondary); font-size: .74rem; }
+  .a-table--sessions td.a-cell-user-cell { display: block; padding-bottom: 8px; }
+  .a-table--sessions td.a-cell-user-cell::before { content: none; }
+  .a-table--sessions td.a-cell-user-cell .a-cell-user { width: 100%; }
+  .a-table--sessions td.a-cell-user-cell .a-cell-user b { overflow-wrap: anywhere; }
+  .a-tablewrap { overflow-x: auto; }
+}

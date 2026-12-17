@@ -313,16 +313,16 @@
   function sessionsTable(list, limit) {
     var rows = (list || []).slice(0, limit || 999);
     if (!rows.length) return empty('camera', 'لا جلسات بعد', 'أول تجربة من الصفحة الرئيسية تظهر هنا.');
-    return '<div class="a-tablewrap"><table class="a-table">' +
+    return '<div class="a-tablewrap"><table class="a-table a-table--sessions">' +
       '<thead><tr><th>المستخدم</th><th>العارض</th><th>المصدر</th><th>التاريخ</th><th>الحالة</th><th class="num">الرصيد</th></tr></thead><tbody>' +
       rows.map(function (s) {
         return '<tr>' +
-          '<td><span class="a-cell-user"><span class="a-avatar a-avatar--sm">' + esc(initials(s.email || 'زائر')) + '</span><b dir="ltr">' + esc(s.email || 'زائر') + '</b></span></td>' +
-          '<td>' + (s.gender === 'f' ? 'أنثى' : s.gender === 'm' ? 'ذكر' : '<span class="a-dim">بدون اختيار</span>') + '</td>' +
-          '<td><span class="a-code">' + esc(s.source || 'demo') + '</span></td>' +
-          '<td class="a-dim">' + when(s.created_at) + '</td>' +
-          '<td>' + statusBadge(s.status) + '</td>' +
-          '<td class="num">' + num(s.credits_spent) + '</td>' +
+          '<td data-label="المستخدم" class="a-cell-user-cell"><span class="a-cell-user"><span class="a-avatar a-avatar--sm">' + esc(initials(s.email || 'زائر')) + '</span><b dir="ltr">' + esc(s.email || 'زائر') + '</b></span></td>' +
+          '<td data-label="العارض">' + (s.gender === 'f' ? 'أنثى' : s.gender === 'm' ? 'ذكر' : '<span class="a-dim">بدون اختيار</span>') + '</td>' +
+          '<td data-label="المصدر"><span class="a-code">' + esc(s.source || 'demo') + '</span></td>' +
+          '<td data-label="التاريخ" class="a-dim">' + when(s.created_at) + '</td>' +
+          '<td data-label="الحالة">' + statusBadge(s.status) + '</td>' +
+          '<td data-label="الرصيد" class="num">' + num(s.credits_spent) + '</td>' +
         '</tr>';
       }).join('') + '</tbody></table></div>';
   }
@@ -385,7 +385,7 @@
     var users = st.recent_users || [];
     var orders = st.recent_orders || [];
 
-    return pageHead('نظرة عامة', 'أرقام حقيقية من قاعدة المشروع، تتحدث كلما دخل مستخدم أو جرّب الصفحة.',
+    return pageHead('نظرة عامة', 'نسخة تجريبية: هذه أرقام عيّنة لعرض الشكل فقط، وليست من قاعدة المشروع.',
         '<a href="#settings" class="a-btn a-btn--secondary">' + ico('settings') + 'الإعدادات</a>') +
       '<section class="a-stats">' +
         stat('المستخدمون', num(st.users), '<b class="a-up">+' + num(st.users_7d) + '</b> هذا الأسبوع', 'users') +
@@ -431,7 +431,7 @@
   /* ---------- sessions ---------- */
   function viewSessions() {
     var st = S.stats || {};
-    return pageHead('الجلسات', 'آخر جلسات التصوير من الصفحة الرئيسية والتطبيق.') +
+    return pageHead('الجلسات', 'نسخة تجريبية: جلسات عيّنة لعرض الشكل فقط.') +
       '<div class="a-card a-card--flush">' + sessionsTable(st.recent_sessions) + '</div>';
   }
 
