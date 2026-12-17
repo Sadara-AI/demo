@@ -1,30 +1,1159 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#F7F4EF" />
-    <title>استوديو صدارة — نسخة تجريبية</title>
-    <meta name="description" content="نسخة تجريبية ثابتة من استوديو صدارة: شاشات التطبيق ببيانات وهمية، بدون حساب ولا خادم." />
-    <meta name="robots" content="noindex, nofollow" />
-    <link rel="icon" href="/demo/favicon.svg" type="image/svg+xml" />
-    <script src="/demo/gate.js"></script>
-    <link rel="stylesheet" href="/demo/fix.css?v=demo3" />
-    <style>
-      /* demo build: a slim strip in the page flow, so it is always visible and never covers content */
-      #sd-demo-bar{display:flex;align-items:center;justify-content:center;gap:7px;height:30px;padding:0 12px;
-        background:#EFE9DE;color:#57514A;border-bottom:1px solid #E3DCCF;
-        font:500 11.5px/1 'IBM Plex Sans Arabic',system-ui,sans-serif;letter-spacing:0;white-space:nowrap;overflow:hidden}
-      #sd-demo-bar i{width:6px;height:6px;border-radius:50%;background:#D9642E;flex:none}
-      #sd-demo-bar b{font-weight:600;color:#14120F}
-      @media (max-width:420px){#sd-demo-bar{font-size:11px;gap:6px}}
-    </style>
-    <script type="module" crossorigin src="/demo/assets/index-DwyHch0e.js"></script>
-    <link rel="stylesheet" crossorigin href="/demo/assets/index-DiDr-Sxc.css">
-  </head>
-  <body>
-    <div id="sd-demo-bar" role="note" dir="rtl"><i></i><b>نسخة تجريبية</b><span>·</span><span>كل الأرقام والبيانات هنا وهمية</span></div>
-    <div id="root"></div>
-    <script src="/demo/boot.js" defer></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صدارة سيو · أوتوبايلوت السيو بالعربي</title>
+<meta name="description" content="صدارة سيو: أوتوبايلوت سيو بالعربي لمن يبني منتجه بنفسه. أضف موقعك، وصّل حساباته، وشغّل الأوتوبايلوت: تدقيق وإصلاح ومحتوى ونشر ومتابعة على جوجل وإجابات المحركات الذكية.">
+<meta name="theme-color" content="#F7F4EE">
+<meta property="og:title" content="صدارة سيو · أوتوبايلوت السيو بالعربي">
+<meta property="og:description" content="سيو يشتغل لوحده. وأنت تبني المنتج.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ===== tokens ===== */
+:root{
+  --paper:#F7F4EE;
+  --paper-2:#FCFAF5;
+  --ink:#14120F;
+  --ink-2:#57514A;
+  --ink-3:#8A8278;
+  --line:#E3DCCF;
+  --line-2:#EFEAE0;
+  --accent:#D9642E;
+  --accent-soft:#FBEAE1;
+  --green:#1D473C;
+  --dark:#121110;
+  --dark-2:#1C1A17;
+  --radius:18px;
+  --shadow:0 24px 60px -32px rgba(20,18,15,.35);
+  --max:1160px;
+  --sans-ar:'IBM Plex Sans Arabic',system-ui,sans-serif;
+  --display-ar:'Noto Kufi Arabic',system-ui,sans-serif;
+  --sans-en:'Inter',system-ui,sans-serif;
+  --display-en:'Instrument Serif',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+section[id]{scroll-margin-block-start:84px}
+::selection{background:#F3D9CB;color:#14120F}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans-ar);
+  font-size:16px;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(1100px 520px at 78% -8%,#FFFDF8 0%,rgba(255,253,248,0) 62%);
+  background-repeat:no-repeat;
+}
+html[lang="en"] body{font-family:var(--sans-en);line-height:1.65}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul,ol{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0;font-weight:600;letter-spacing:-.01em}
+p{margin:0}
+.ltr{unicode-bidi:isolate;direction:ltr;display:inline-block}
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:24px}
+
+/* ===== type ===== */
+h1{font-family:var(--display-ar);font-size:clamp(32px,5vw,58px);line-height:1.24;font-weight:600}
+html[lang="en"] h1{font-family:var(--display-en);font-size:clamp(40px,5.4vw,68px);line-height:1.04;font-weight:400;letter-spacing:-.02em}
+h2{font-family:var(--display-ar);font-size:clamp(26px,3.4vw,40px);line-height:1.32}
+html[lang="en"] h2{font-family:var(--display-en);font-size:clamp(30px,3.8vw,46px);line-height:1.1;font-weight:400;letter-spacing:-.015em}
+h3{font-size:18px;line-height:1.5;font-weight:600}
+html[lang="en"] h3{font-family:var(--sans-en);font-size:17px;font-weight:600}
+.lead{font-size:clamp(16px,1.5vw,19px);color:var(--ink-2);line-height:1.85;max-width:52ch}
+.body{font-size:16px;color:var(--ink-2);line-height:1.9;max-width:56ch;margin-top:16px}
+html[lang="en"] .body{line-height:1.75}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:12.5px;letter-spacing:.02em;color:var(--ink-3);
+  margin-bottom:18px;font-weight:500;
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+.eyebrow .idx{
+  font-family:var(--sans-en);font-size:11px;letter-spacing:.08em;
+  color:var(--ink-3);border:1px solid var(--line);
+  border-radius:5px;padding:1px 6px;line-height:1.6;
+}
+.eyebrow-light{color:#B7AFA2}
+.eyebrow-light .idx{border-color:#3A3631;color:#B7AFA2}
+
+/* ===== header ===== */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,244,238,.82);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid transparent;
+}
+.site-head.stuck{border-bottom-color:var(--line)}
+.head-in{display:flex;align-items:center;gap:28px;height:68px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--display-ar);font-size:17px;font-weight:600}
+html[lang="en"] .brand{font-family:var(--display-en);font-size:22px;font-weight:400}
+.brand em{font-style:normal;color:var(--accent)}
+.nav{display:flex;gap:26px;margin-inline-start:auto;font-size:14.5px;color:var(--ink-2)}
+.nav a{padding-block:6px;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.nav a:hover{color:var(--ink);border-bottom-color:var(--ink)}
+.head-actions{display:flex;align-items:center;gap:10px;margin-inline-start:auto}
+.nav + .head-actions{margin-inline-start:0}
+.lang{
+  border:1px solid var(--line);background:transparent;color:var(--ink-2);
+  font-family:var(--sans-en);font-size:12px;letter-spacing:.06em;
+  padding:6px 10px;border-radius:8px;cursor:pointer;transition:.2s;
+}
+.lang:hover{border-color:var(--ink);color:var(--ink)}
+
+/* ===== buttons ===== */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:14px 24px;border-radius:11px;font-size:15px;font-weight:500;
+  border:1px solid transparent;transition:transform .15s ease,background .2s,border-color .2s,color .2s;
+  white-space:nowrap;
+}
+.btn:active{transform:translateY(1px)}
+.btn-ink{background:var(--ink);color:var(--paper-2)}
+.btn-ink:hover{background:#000}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:transparent}
+.btn-ghost:hover{border-color:var(--ink);background:rgba(20,18,15,.03)}
+.btn-paper{background:var(--paper-2);color:var(--ink);padding:16px 30px;font-size:16px}
+.btn-paper:hover{background:#fff}
+.btn-sm{padding:9px 16px;font-size:13.5px;border-radius:9px}
+.btn-full{width:100%;margin-top:22px}
+
+/* ===== hero ===== */
+.hero{padding-block:clamp(36px,6vw,76px) clamp(44px,6vw,84px)}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(32px,5vw,64px);align-items:center}
+.hero-copy h1{margin-bottom:20px}
+.hero-cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.micro{margin-top:16px;font-size:12.5px;color:var(--ink-3);letter-spacing:.01em}
+
+/* product panel */
+.panel{
+  background:linear-gradient(180deg,#191714 0%,#131210 100%);
+  color:#EFEAE2;border-radius:var(--radius);
+  padding:18px 18px 14px;box-shadow:var(--shadow);
+  border:1px solid #2A2724;
+  font-size:13px;
+}
+.panel-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:14px;border-bottom:1px solid #2A2724}
+.panel-title{display:flex;align-items:center;gap:8px;font-size:13.5px}
+.panel-title strong{font-weight:500}
+.pulse{width:7px;height:7px;border-radius:50%;background:#6BD08F;box-shadow:0 0 0 3px rgba(107,208,143,.15)}
+.pill{font-size:11px;padding:2px 8px;border-radius:20px;border:1px solid #3A3631;color:#B7AFA2}
+.pill-on{color:#8FE0AA;border-color:rgba(143,224,170,.35);background:rgba(143,224,170,.08)}
+.panel-time{font-size:11.5px;color:#8E877D}
+
+.score-row{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:16px 0 14px;border-bottom:1px solid #2A2724}
+.score-label{font-size:11.5px;color:#8E877D}
+.score-val{display:flex;align-items:baseline;gap:8px;margin-top:2px}
+.score-val b{font-family:var(--sans-en);font-size:34px;font-weight:500;line-height:1;letter-spacing:-.02em}
+.up{font-family:var(--sans-en);font-size:12px;color:#8FE0AA;background:rgba(143,224,170,.1);border-radius:5px;padding:1px 5px}
+.bars{display:flex;align-items:flex-end;gap:3px;height:34px;margin-top:12px}
+.bars i{flex:1;height:var(--h);background:#3B3730;border-radius:2px}
+.bars i:nth-last-child(-n+3){background:var(--accent)}
+
+.metrics{display:grid;grid-template-columns:1fr;gap:0}
+.metrics li{display:grid;grid-template-columns:1fr auto;align-items:baseline;padding-block:4.5px;border-bottom:1px dashed #2A2724;font-size:12px}
+.metrics li:last-child{border-bottom:0}
+.metrics span{color:#B7AFA2;font-family:var(--sans-en);font-size:11.5px;letter-spacing:.01em}
+.metrics b{font-family:var(--sans-en);font-size:13px;font-weight:500;grid-column:2}
+.metrics small{grid-column:1;color:#7E776D;font-size:10.5px}
+
+.queue{padding-top:14px}
+.queue-head{display:flex;justify-content:space-between;font-size:11.5px;color:#8E877D;margin-bottom:10px}
+.queue-head .count{font-family:var(--sans-en);color:#B7AFA2}
+.queue-list li{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;padding-block:8px;border-bottom:1px solid #221F1C}
+.queue-list li:last-child{border-bottom:0}
+.tag{font-size:10px;padding:2px 7px;border-radius:5px;border:1px solid #3A3631;color:#B7AFA2;white-space:nowrap}
+.tag-content{color:#F0B49A;border-color:rgba(217,100,46,.4);background:rgba(217,100,46,.1)}
+.tag-tech{color:#A9C7F0;border-color:rgba(120,160,220,.35);background:rgba(120,160,220,.08)}
+.tag-done{color:#8FE0AA;border-color:rgba(143,224,170,.3);background:rgba(143,224,170,.07)}
+.qtext{font-size:12.5px;color:#E6E0D6;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.qact{font-size:11px;color:var(--paper-2);background:#2C2823;border-radius:6px;padding:3px 9px;white-space:nowrap}
+.qdone{background:transparent;color:#6E675E}
+.panel-foot{font-size:11px;color:#7E776D;padding-top:12px;margin-top:2px;border-top:1px solid #2A2724}
+
+/* ===== strip ===== */
+.strip{border-block:1px solid var(--line);background:var(--paper-2)}
+.strip-in{display:flex;align-items:center;gap:22px;padding-block:16px;flex-wrap:wrap}
+.strip-label{font-size:12px;color:var(--ink-3);white-space:nowrap}
+.strip-list{display:flex;gap:22px;flex-wrap:wrap;font-family:var(--sans-en);font-size:13px;color:var(--ink-2);letter-spacing:.01em}
+.strip-list li{opacity:.72}
+
+/* ===== sections ===== */
+.section{padding-block:clamp(56px,7vw,100px)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.sec-head{max-width:640px;margin-bottom:clamp(32px,4vw,52px)}
+.sec-head h2{max-width:22ch}
+
+/* stats */
+.stats{display:grid;gap:0;border-top:1px solid var(--line)}
+.stats li{padding-block:18px;border-bottom:1px solid var(--line)}
+.stats b{font-family:var(--sans-en);font-size:clamp(26px,2.6vw,34px);font-weight:500;letter-spacing:-.02em;display:block;line-height:1.1;color:var(--ink)}
+.stats span{display:block;font-size:14.5px;color:var(--ink-2);margin-top:6px;max-width:40ch}
+.stats small{display:block;font-size:11px;color:var(--ink-3);margin-top:6px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+.steps li{padding:26px 22px 26px 0;border-inline-end:1px solid var(--line)}
+html[dir="rtl"] .steps li{padding:26px 0 26px 22px}
+.steps li:last-child{border-inline-end:0;padding-inline-end:0}
+.step-n{font-family:var(--sans-en);font-size:11px;letter-spacing:.1em;color:var(--accent);display:block;margin-bottom:14px}
+.steps h3{margin-bottom:8px}
+.steps p{font-size:14px;color:var(--ink-2);line-height:1.8}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:14px;
+  padding:24px;transition:border-color .2s,transform .2s;
+}
+.card:hover{border-color:#CFC6B6}
+.card h3{margin-bottom:8px;font-size:16.5px}
+.card p{font-size:14px;color:var(--ink-2);line-height:1.8}
+.card-wide{grid-column:span 2}
+.cards .card:last-child{grid-column:span 2}
+
+/* band */
+.band{background:var(--dark);color:#EFEAE2;padding-block:clamp(56px,7vw,96px)}
+.band-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,64px);align-items:center}
+.band h2{color:#FBF9F4;margin-bottom:18px}
+.band .body{color:#B7AFA2}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chips li{
+  font-family:var(--sans-en);font-size:12px;letter-spacing:.01em;
+  padding:6px 12px;border-radius:20px;border:1px solid #3A3631;color:#C9C2B7;
+}
+.answer-card{background:var(--dark-2);border:1px solid #2E2A26;border-radius:16px;padding:22px}
+.answer-q{font-size:15px;color:#EFEAE2;margin-bottom:18px;line-height:1.7}
+.answer-line{display:flex;align-items:baseline;gap:8px;padding-block:11px;border-top:1px solid #2A2724;font-size:12.5px}
+.answer-line b{font-family:var(--sans-en);font-size:18px;font-weight:500;color:#FBF9F4;margin-inline-start:auto}
+.answer-line .lbl{color:#8E877D}
+.answer-line .src{color:#F0B49A;margin-inline-start:auto;font-size:12.5px}
+.sample-note{font-size:10.5px;color:#6E675E;margin-top:14px}
+
+/* approval */
+.ticks{margin-top:22px;display:grid;gap:10px}
+.ticks li{position:relative;padding-inline-start:26px;font-size:14.5px;color:var(--ink-2)}
+.ticks li::before{
+  content:"";position:absolute;inset-inline-start:0;top:.55em;
+  width:14px;height:14px;border-radius:50%;
+  background:var(--accent-soft);
+  border:1px solid rgba(217,100,46,.35);
+}
+.ticks li::after{
+  content:"";position:absolute;inset-inline-start:4.5px;top:.92em;
+  width:5px;height:2.5px;border-inline-start:1.5px solid var(--accent);
+  border-bottom:1.5px solid var(--accent);transform:rotate(-45deg);
+}
+.approve-card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:16px;
+  padding:24px;box-shadow:var(--shadow);
+}
+.approve-head{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--ink-3);margin-bottom:16px}
+.approve-text{font-size:17px;line-height:1.8;color:var(--ink);font-weight:500}
+.approve-meta{font-size:12.5px;color:var(--ink-3);margin-top:10px}
+.approve-actions{display:flex;gap:8px;margin-top:22px}
+.a-primary{background:var(--ink);color:var(--paper-2);border-radius:9px;padding:9px 18px;font-size:13.5px}
+.a-ghost{border:1px solid var(--line);border-radius:9px;padding:9px 16px;font-size:13.5px;color:var(--ink-2)}
+
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:start}
+.plan{background:var(--paper-2);border:1px solid var(--line);border-radius:16px;padding:26px;position:relative}
+.plan-hero{border-color:var(--ink);box-shadow:var(--shadow)}
+.plan-badge{
+  position:absolute;inset-block-start:-11px;inset-inline-start:26px;
+  background:var(--accent);color:#fff;font-size:11px;padding:3px 10px;border-radius:20px;
+}
+.plan h3{font-size:15px;color:var(--ink-2);font-weight:500}
+.plan-sub{font-size:13px;color:var(--ink-3);margin-top:4px}
+.plan-price{display:flex;align-items:baseline;gap:6px;margin-top:18px;padding-bottom:18px;border-bottom:1px solid var(--line-2)}
+.plan-price b{font-family:var(--sans-en);font-size:36px;font-weight:500;letter-spacing:-.02em;line-height:1}
+.plan-price span{font-size:12.5px;color:var(--ink-3)}
+.plan ul{margin-top:18px;display:grid;gap:9px;font-size:13.5px;color:var(--ink-2)}
+.plan ul li{position:relative;padding-inline-start:18px}
+.plan ul li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:6px;height:1.5px;background:var(--ink-3)}
+.price-note{font-size:12.5px;color:var(--ink-3);margin-top:22px}
+
+/* faq */
+.faq-intro{position:sticky;top:96px}
+.faq-list details{border-bottom:1px solid var(--line);padding-block:4px}
+.faq-list summary{
+  cursor:pointer;list-style:none;padding-block:18px;font-size:16px;font-weight:500;
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{
+  content:"+";font-family:var(--sans-en);font-size:18px;color:var(--ink-3);
+  transition:transform .2s;flex:0 0 auto;
+}
+.faq-list details[open] summary::after{transform:rotate(45deg)}
+.faq-list p{font-size:14.5px;color:var(--ink-2);line-height:1.85;padding-bottom:20px;max-width:52ch}
+
+/* cta */
+.cta-band{background:var(--dark);color:#FBF9F4;padding-block:clamp(64px,8vw,110px)}
+.cta-in{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;flex-wrap:wrap}
+.cta-band h2{color:#FBF9F4;font-size:clamp(30px,4.4vw,54px);line-height:1.24}
+html[lang="en"] .cta-band h2{font-size:clamp(34px,4.6vw,58px);line-height:1.06}
+.cta-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.cta-micro{font-size:12.5px;color:#8E877D}
+
+/* footer */
+.foot{background:var(--dark);color:#B7AFA2;border-top:1px solid #24211E;padding-block:44px 24px}
+.foot-in{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
+.foot-brand{max-width:320px}
+.foot-brand span{font-family:var(--display-ar);font-size:16px;color:#EFEAE2}
+html[lang="en"] .foot-brand span{font-family:var(--display-en);font-size:20px}
+.foot-brand em{font-style:normal;color:var(--accent)}
+.foot-brand img{margin-bottom:12px}
+.foot-brand p{font-size:13px;margin-top:10px;line-height:1.8}
+.foot-cols{display:flex;gap:64px}
+.foot-cols h4{font-size:12px;color:#8E877D;font-weight:500;margin-bottom:10px;letter-spacing:.02em}
+.foot-cols a{display:block;font-size:13.5px;padding-block:3px}
+.foot-cols a:hover{color:#EFEAE2}
+.foot-base{display:flex;justify-content:space-between;font-size:11.5px;color:#6E675E;margin-top:40px;padding-top:18px;border-top:1px solid #24211E;font-family:var(--sans-en)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  *{animation:none!important}
+}
+
+/* ===== responsive ===== */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .two{grid-template-columns:1fr;gap:36px}
+  .band-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .steps li{border-inline-end:0;border-bottom:1px solid var(--line);padding:22px 0}
+  .cards{grid-template-columns:1fr 1fr}
+  .card-wide{grid-column:span 2}
+.cards .card:last-child{grid-column:span 2}
+  .plans{grid-template-columns:1fr}
+  .faq-intro{position:static}
+  .cta-in{align-items:flex-start;flex-direction:column}
+}
+@media (max-width:900px){
+  .nav{display:none}
+  .head-actions{margin-inline-start:auto}
+}
+@media (max-width:640px){
+  .wrap{padding-inline:18px}
+  .head-in{height:60px;gap:12px}
+  .brand{font-size:15px}
+  html[lang="en"] .brand{font-size:19px}
+  .hero{padding-block:26px 40px}
+  .hero-copy h1{margin-bottom:14px}
+  .hero-cta{margin-top:22px}
+  .hero-cta .btn{flex:1 1 auto}
+  .panel{padding:14px 14px 10px;border-radius:14px}
+  .score-row{grid-template-columns:112px 1fr;gap:12px}
+  .score-val b{font-size:28px}
+  .bars{height:28px}
+  .metrics span{font-size:10.5px}
+  .metrics small{display:none}
+  .qtext{font-size:12px}
+  .cards{grid-template-columns:1fr}
+  .card-wide{grid-column:span 1}
+  .cards .card:last-child{grid-column:span 1}
+  .steps{grid-template-columns:1fr}
+  .strip-in{gap:14px}
+  .strip-list{gap:16px;font-size:12px}
+  .cta-band h2{font-size:clamp(26px,7.4vw,34px)}
+  .foot-cols{gap:40px}
+  .sec-head h2{max-width:none}
+}
+
+</style>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJTYWRhcmEgU0VPIj4KICA8cmVjdCB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHJ4PSI4IiBmaWxsPSIjMTQxMjBGIi8+CiAgPHBhdGggZD0iTTkgMjEuNWMxLjYgMS4yIDMuNiAxLjkgNS44IDEuOSAyLjYgMCA0LjItMS4xIDQuMi0yLjggMC0xLjUtMS4xLTIuMy0zLjgtMi45bC0xLjQtLjNjLTMtLjYtNC42LTItNC42LTQuNUM5LjIgMTAgMTEuNyA4IDE1LjQgOGMyLjEgMCA0IC42IDUuNCAxLjZsLTEuNSAyLjZjLTEuMi0uOC0yLjUtMS4yLTQtMS4yLTIuMyAwLTMuNi45LTMuNiAyLjMgMCAxLjIuOSAxLjkgMy4yIDIuNGwxLjQuM2MzLjMuNyA1LjEgMi4yIDUuMSA0LjkgMCAzLjEtMi44IDUuMS02LjkgNS4xLTIuNiAwLTQuOS0uOC02LjUtMi4yeiIgZmlsbD0iI0Y3RjRFRSIvPgogIDxjaXJjbGUgY3g9IjI0IiBjeT0iOSIgcj0iMi42IiBmaWxsPSIjRDk2NDJFIi8+Cjwvc3ZnPgo=" type="image/svg+xml">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="Sadara SEO">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJTYWRhcmEgU0VPIj4KICA8cmVjdCB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHJ4PSI4IiBmaWxsPSIjMTQxMjBGIi8+CiAgPHBhdGggZD0iTTkgMjEuNWMxLjYgMS4yIDMuNiAxLjkgNS44IDEuOSAyLjYgMCA0LjItMS4xIDQuMi0yLjggMC0xLjUtMS4xLTIuMy0zLjgtMi45bC0xLjQtLjNjLTMtLjYtNC42LTItNC42LTQuNUM5LjIgMTAgMTEuNyA4IDE1LjQgOGMyLjEgMCA0IC42IDUuNCAxLjZsLTEuNSAyLjZjLTEuMi0uOC0yLjUtMS4yLTQtMS4yLTIuMyAwLTMuNi45LTMuNiAyLjMgMCAxLjIuOSAxLjkgMy4yIDIuNGwxLjQuM2MzLjMuNyA1LjEgMi4yIDUuMSA0LjkgMCAzLjEtMi44IDUuMS02LjkgNS4xLTIuNiAwLTQuOS0uOC02LjUtMi4yeiIgZmlsbD0iI0Y3RjRFRSIvPgogIDxjaXJjbGUgY3g9IjI0IiBjeT0iOSIgcj0iMi42IiBmaWxsPSIjRDk2NDJFIi8+Cjwvc3ZnPgo=" alt="" width="26" height="26">
+      <span class="brand-name" data-i18n="brand">صدارة <em>سيو</em></span>
+    </a>
+    <nav class="nav" aria-label="main">
+      <a href="#how" data-i18n="nav.how">كيف يعمل</a>
+      <a href="#does" data-i18n="nav.does">المنتج</a>
+      <a href="#engines" data-i18n="nav.engines">المحركات</a>
+      <a href="#price" data-i18n="nav.price">الأسعار</a>
+      <a href="#faq" data-i18n="nav.faq">الأسئلة</a>
+    </nav>
+    <div class="head-actions">
+      <button class="lang" id="langToggle" type="button" aria-label="Switch language">
+        <span data-i18n="nav.lang">EN</span>
+      </button>
+      <a class="btn btn-ink btn-sm" href="#cta" data-i18n="nav.cta">ابدأ التجربة</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span><span data-i18n="hero.eyebrow">أوتوبايلوت السيو لمن يبني منتجه لوحده</span></p>
+        <h1 data-i18n="hero.h1">سيو يشتغل لوحده،<br>وأنت تبني المنتج.</h1>
+        <p class="lead" data-i18n="hero.lead">أضف موقعك، وصّل حساباته، وشغّل الأوتوبايلوت. صدارة تدقّق، تصلّح، تكتب، تنشر، وتتابع ظهورك في جوجل وإجابات المحركات الذكية، أسبوعًا بأسبوع، وبموافقتك قبل أي نشر.</p>
+        <div class="hero-cta">
+          <a class="btn btn-ink" href="#cta" data-i18n="hero.cta1">شغّل الأوتوبايلوت</a>
+          <a class="btn btn-ghost" href="#how" data-i18n="hero.cta2">شوف خطوة بخطوة</a>
+        </div>
+        <p class="micro" data-i18n="hero.micro">14 يوم تجربة · بدون كارت · عربي أولًا</p>
+      </div>
+
+      <!-- product panel -->
+      <div class="panel" aria-label="product preview">
+        <div class="panel-top">
+          <div class="panel-title">
+            <span class="pulse"></span>
+            <strong data-i18n="panel.title">الأوتوبايلوت</strong>
+            <span class="pill pill-on" data-i18n="panel.on">شغّال</span>
+          </div>
+          <span class="panel-time" data-i18n="panel.time">آخر دورة: النهاردة 09:40</span>
+        </div>
+
+        <div class="score-row">
+          <div class="score">
+            <span class="score-label" data-i18n="panel.scoreLabel">ظهورك</span>
+            <div class="score-val"><b>68</b><span class="up">+9</span></div>
+            <div class="bars" aria-hidden="true">
+              <i style="--h:34%"></i><i style="--h:42%"></i><i style="--h:39%"></i><i style="--h:55%"></i><i style="--h:61%"></i><i style="--h:58%"></i><i style="--h:72%"></i><i style="--h:80%"></i><i style="--h:86%"></i>
+            </div>
+          </div>
+          <ul class="metrics">
+            <li><span>Google</span><b>12.4</b><small data-i18n="panel.m1">متوسط الترتيب</small></li>
+            <li><span>AI Overviews</span><b>6</b><small data-i18n="panel.m2">ظهور</small></li>
+            <li><span>ChatGPT</span><b>4</b><small data-i18n="panel.m3">إشارة</small></li>
+            <li><span>Perplexity</span><b>2</b><small data-i18n="panel.m3">إشارة</small></li>
+            <li><span>Gemini</span><b>3</b><small data-i18n="panel.m3">إشارة</small></li>
+          </ul>
+        </div>
+
+        <div class="queue">
+          <div class="queue-head">
+            <span data-i18n="panel.queue">إجراءات مستنية موافقتك</span>
+            <span class="count ltr">3 / 12</span>
+          </div>
+          <ul class="queue-list">
+            <li>
+              <span class="tag tag-content" data-i18n="panel.t.content">محتوى</span>
+              <span class="qtext" data-i18n="panel.q1">صفحة مقارنة: منتجك مقابل البديل الأشهر</span>
+              <span class="qact" data-i18n="panel.approve">موافقة</span>
+            </li>
+            <li>
+              <span class="tag tag-tech" data-i18n="panel.t.tech">تقني</span>
+              <span class="qtext" data-i18n="panel.q2">إصلاح 14 صفحة بدون وصف</span>
+              <span class="qact" data-i18n="panel.approve">موافقة</span>
+            </li>
+            <li>
+              <span class="tag tag-done" data-i18n="panel.t.done">تم</span>
+              <span class="qtext" data-i18n="panel.q3">llms.txt وبيانات منظّمة للمقالات</span>
+              <span class="qact qdone" data-i18n="panel.done">نُفِّذ</span>
+            </li>
+          </ul>
+        </div>
+        <p class="panel-foot" data-i18n="panel.foot">الدورة الجاية: بكرة 09:00 · 9 إجراءات في الخطة</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTEGRATIONS STRIP -->
+  <section class="strip">
+    <div class="wrap strip-in">
+      <span class="strip-label" data-i18n="strip.label">يشتغل مع</span>
+      <ul class="strip-list">
+        <li>Salla</li><li>Zid</li><li>Shopify</li><li>WordPress</li><li>Webflow</li><li>Ghost</li><li>Search Console</li><li>GA4</li><li>GitHub</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="section problem" id="problem">
+    <div class="wrap two">
+      <div>
+        <p class="eyebrow"><span class="idx">01</span><span data-i18n="prob.eyebrow">المشكلة</span></p>
+        <h2 data-i18n="prob.h2">تعرف تبني. لا وقت لديك لتعرف كيف تُسوِّق.</h2>
+        <p class="body" data-i18n="prob.p1">أدوات السيو تعطيك تقريرًا من 40 صفحة ثم تقول: اعمل خطة. والوكالة تأخذ آلافًا وتشرح لك لماذا نزل الترتيب. والوقت بين الاثنين هو وقت منتجك.</p>
+        <p class="body" data-i18n="prob.p2">وفي 2026 تغيّرت الحكاية أكثر: جزء من نقرات جوجل صار يأتي من إجابات الذكاء الاصطناعي، والعميل يسأل مساعدًا ذكيًا قبل أن يفتح جوجل أصلًا.</p>
+      </div>
+      <ul class="stats">
+        <li>
+          <b>13.6%</b>
+          <span data-i18n="prob.s1">من نقرات جوجل للموقع النموذجي صارت من ميزات الذكاء الاصطناعي</span>
+          <small data-i18n="prob.s1src">تحليل Search Engine Land لبيانات Search Console، ديسمبر 2026</small>
+        </li>
+        <li>
+          <b>+73%</b>
+          <span data-i18n="prob.s2">نمو حصة Reddit في استشهادات المحركات الذكية بين أكتوبر 2025 ويناير 2026</span>
+          <small data-i18n="prob.s2src">تحليل بيانات استشهادات، 2026</small>
+        </li>
+        <li>
+          <b>54$</b>
+          <span data-i18n="prob.s3">وسيط سعر أول خطة في أداة سيو عالمية شهريًا، ولا تزال تحتاج من يشغّلها</span>
+          <small data-i18n="prob.s3src">مؤشر أسعار أدوات السيو، 2026</small>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="section how" id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow"><span class="idx">02</span><span data-i18n="how.eyebrow">كيف يعمل</span></p>
+        <h2 data-i18n="how.h2">أربع خطوات، ثم يسيب يدك.</h2>
+        <p class="body" data-i18n="how.lead">مفيش لوحة أرقام تحتاج تتعلمها. فيه إجراءات واضحة وجملة واحدة لكل واحدة.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-n">01</span>
+          <h3 data-i18n="how.s1t">اربط</h3>
+          <p data-i18n="how.s1">موقعك، وSearch Console، ومتجرك أو نظام إدارة المحتوى. عشر دقايق، ونسحب اللي محتاجينه.</p>
+        </li>
+        <li>
+          <span class="step-n">02</span>
+          <h3 data-i18n="how.s2t">خطّط</h3>
+          <p data-i18n="how.s2">نقرأ كلماتك ومنافسيك ونخرج بخطة مكتوبة بالعربي: ما نصلحه، وما نكتبه، وما لا يستحق.</p>
+        </li>
+        <li>
+          <span class="step-n">03</span>
+          <h3 data-i18n="how.s3t">شغّل</h3>
+          <p data-i18n="how.s3">الأوتوبايلوت ينفّذ أسبوعًا بأسبوع. كل إجراء يصلك بجملة واحدة: وافق، عدّل، أو ارفض.</p>
+        </li>
+        <li>
+          <span class="step-n">04</span>
+          <h3 data-i18n="how.s4t">تابع</h3>
+          <p data-i18n="how.s4">ترتيبك في جوجل، ذكرك في إجابات المحركات الذكية، وما تغيّر، في تقرير واحد بدل لوحة أرقام.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- WHAT IT DOES -->
+  <section class="section does" id="does">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow"><span class="idx">03</span><span data-i18n="does.eyebrow">ما الذي يفعله</span></p>
+        <h2 data-i18n="does.h2">كل ما يفعله فريق سيو، في دورة واحدة.</h2>
+      </div>
+      <div class="cards">
+        <article class="card card-wide">
+          <h3 data-i18n="does.c1t">تدقيق تقني وإصلاح من نفس المكان</h3>
+          <p data-i18n="does.c1">زحف كامل للموقع بما فيه الصفحات المبنية بالجافاسكربت: سرعة، روابط مكسورة، محتوى مكرر، بيانات منظّمة، خرائط موقع. الفرق إن الإصلاح يتم هنا، لا في تقرير.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="does.c2t">محتوى عربي بصوتك</h3>
+          <p data-i18n="does.c2">مقالات وصفحات بالفصحى أو بلهجتك، مبنية على نية البحث العربي لا على ترجمة إنجليزية.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="does.c3t">صفحات SaaS التي تبيع</h3>
+          <p data-i18n="does.c3">مقارنات، بدائل، تكاملات، حالات استخدام، وقاموس مصطلحات: الأنواع التي تجيب عملاء لا زيارات.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="does.c4t">ظهور في إجابات الذكاء الاصطناعي</h3>
+          <p data-i18n="does.c4">نسأل المحركات التي يسألها عملاؤك، ونسجّل من ذُكر بدلًا منك، ونحوّل الفجوة إلى مهام.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="does.c5t">تهيئة تقنية للمحركات الذكية</h3>
+          <p data-i18n="does.c5">بيانات منظّمة، ملف llms.txt، وضبط وصول الزواحف، بالأرقام لا بالتوصيات.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="does.c6t">روابط داخلية وتحديث القديم</h3>
+          <p data-i18n="does.c6">نربط المقالات ببعضها، ونعيد تحديث الصفحات التي نزل ترتيبها بدل كتابة صفحة جديدة كل مرة.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="does.c7t">كل تغيير موثّق</h3>
+          <p data-i18n="does.c7">سجل واضح: من فعل ماذا، ومتى، وما نتيجته. لا شيء يحدث من ورائك.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENGINES -->
+  <section class="band" id="engines">
+    <div class="wrap band-grid">
+      <div>
+        <p class="eyebrow eyebrow-light"><span class="idx">04</span><span data-i18n="eng.eyebrow">جوجل والمحركات الذكية</span></p>
+        <h2 data-i18n="eng.h2">محرّكان، وواجهة واحدة.</h2>
+        <p class="body" data-i18n="eng.p">عميلك يسأل ChatGPT وPerplexity وGemini قبل أن يبحث. صدارة تعمل على الاثنين في الدورة نفسها: الصفحة التي تترتب في جوجل هي نفسها التي تُقتبس في الإجابة.</p>
+        <ul class="chips">
+          <li>ChatGPT</li><li>Perplexity</li><li>Gemini</li><li>Claude</li><li>AI Overviews</li><li>AI Mode</li>
+        </ul>
+      </div>
+      <div class="answer-card">
+        <p class="answer-q" data-i18n="eng.q">«إيه أفضل أداة سيو للسوق العربي؟»</p>
+        <div class="answer-line"><span class="lbl" data-i18n="eng.l1">ذُكرتَ في</span><b>4</b><span class="lbl" data-i18n="eng.of">من 12 إجابة</span></div>
+        <div class="answer-line"><span class="lbl" data-i18n="eng.l2">المنافس الأول</span><b>9</b><span class="lbl" data-i18n="eng.of">من 12 إجابة</span></div>
+        <div class="answer-line"><span class="lbl" data-i18n="eng.l3">أقوى مصدر يُستشهد به</span><span class="src" data-i18n="eng.src">صفحة مقارنة على موقعك</span></div>
+        <p class="sample-note" data-i18n="eng.note">بيانات تجريبية للعرض</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROVAL -->
+  <section class="section approval" id="approval">
+    <div class="wrap two">
+      <div>
+        <p class="eyebrow"><span class="idx">05</span><span data-i18n="app.eyebrow">التحكم</span></p>
+        <h2 data-i18n="app.h2">لا شيء يُنشر من غيرك.</h2>
+        <p class="body" data-i18n="app.p">الأوتوبايلوت لا يفتح بابًا ويمشي. كل إجراء يصلك بجملة واضحة: ما سيتغيّر، على أي صفحات، ولماذا. توافق بضغطة، أو تعدّل بنفسك.</p>
+        <ul class="ticks">
+          <li data-i18n="app.t1">موافقة لكل دفعة تغييرات، لا لكل سطر</li>
+          <li data-i18n="app.t2">إيقاف فوري في أي وقت</li>
+          <li data-i18n="app.t3">سجل كامل لكل ما نُفِّذ</li>
+        </ul>
+      </div>
+      <div class="approve-card">
+        <div class="approve-head">
+          <span data-i18n="app.cardTitle">مراجعة قبل النشر</span>
+          <span class="pill" data-i18n="app.wait">مستنية موافقتك</span>
+        </div>
+        <p class="approve-text" data-i18n="app.cardText">هنضيف وصف meta لـ 14 صفحة، ونحدّث عنوان 3 صفحات فيها كلمة «أسعار».</p>
+        <p class="approve-meta" data-i18n="app.cardMeta">التأثير المتوقع: +6% في نسبة النقر · لا صفحات ستُحذف</p>
+        <div class="approve-actions">
+          <span class="a-primary" data-i18n="app.ok">موافق</span>
+          <span class="a-ghost" data-i18n="app.edit">عدّل</span>
+          <span class="a-ghost" data-i18n="app.no">ارفض</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section price" id="price">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow"><span class="idx">06</span><span data-i18n="price.eyebrow">الأسعار</span></p>
+        <h2 data-i18n="price.h2">سعر مؤسس، لا سعر وكالة.</h2>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <h3 data-i18n="price.p1t">بداية</h3>
+          <p class="plan-sub" data-i18n="price.p1s">لموقع واحد وبداية هادئة</p>
+          <p class="plan-price"><b>99</b><span data-i18n="price.per">ر.س / شهر</span></p>
+          <ul>
+            <li data-i18n="price.f1">تدقيق شهري كامل</li>
+            <li data-i18n="price.f2">4 مقالات في الشهر</li>
+            <li data-i18n="price.f3">متابعة ظهور المحركات الذكية</li>
+            <li data-i18n="price.f4">تقرير أسبوعي بالعربي</li>
+            <li data-i18n="price.f5">موافقة قبل كل نشر</li>
+          </ul>
+          <a class="btn btn-ghost btn-full" href="#cta" data-i18n="price.cta">ابدأ</a>
+        </article>
+        <article class="plan plan-hero">
+          <span class="plan-badge" data-i18n="price.badge">الأكثر اختيارًا</span>
+          <h3 data-i18n="price.p2t">نمو</h3>
+          <p class="plan-sub" data-i18n="price.p2s">موقع واحد، أوتوبايلوت كامل</p>
+          <p class="plan-price"><b>299</b><span data-i18n="price.per">ر.س / شهر</span></p>
+          <ul>
+            <li data-i18n="price.g1">كل ما في «بداية»</li>
+            <li data-i18n="price.g2">أوتوبايلوت أسبوعي كامل</li>
+            <li data-i18n="price.g3">12 مقالًا في الشهر</li>
+            <li data-i18n="price.g4">إصلاحات تقنية تلقائية</li>
+            <li data-i18n="price.g5">صفحات مقارنات وبدائل</li>
+            <li data-i18n="price.g6">متابعة يومية للترتيب</li>
+            <li data-i18n="price.g7">ربط نظام إدارة المحتوى</li>
+          </ul>
+          <a class="btn btn-ink btn-full" href="#cta" data-i18n="price.cta2">شغّل الأوتوبايلوت</a>
+        </article>
+        <article class="plan">
+          <h3 data-i18n="price.p3t">وكالة</h3>
+          <p class="plan-sub" data-i18n="price.p3s">لمن يدير أكثر من مشروع</p>
+          <p class="plan-price"><b>899</b><span data-i18n="price.per">ر.س / شهر</span></p>
+          <ul>
+            <li data-i18n="price.a1">5 مواقع</li>
+            <li data-i18n="price.a2">هوية بيضاء للتقارير</li>
+            <li data-i18n="price.a3">موافقات متعددة المستخدمين</li>
+            <li data-i18n="price.a4">تصدير كل البيانات</li>
+          </ul>
+          <a class="btn btn-ghost btn-full" href="#cta" data-i18n="price.cta3">تواصل معنا</a>
+        </article>
+      </div>
+      <p class="price-note" data-i18n="price.note">الأسعار بالريال السعودي، وتُخصم 20% عند الدفع السنوي. الدفع بالجنيه المصري قريبًا.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="wrap two">
+      <div class="faq-intro">
+        <p class="eyebrow"><span class="idx">07</span><span data-i18n="faq.eyebrow">الأسئلة</span></p>
+        <h2 data-i18n="faq.h2">اللي بيوقف الناس قبل ما تشترك.</h2>
+        <p class="body" data-i18n="faq.lead">لو سؤالك مش هنا، اسألنا مباشرة.</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary data-i18n="faq.q1">ده مش سبام؟</summary>
+          <p data-i18n="faq.a1">لا. جوجل تمنع المحتوى المولَّد بكميات من غير قيمة. لذلك كل صفحة تُكتب على نية بحث حقيقية، بمراجعة منك، وبإيقاع بطيء مقصود.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q2">هو ينشر لوحده فعلًا؟</summary>
+          <p data-i18n="faq.a2">في وضع الموافقة، نعم بعد ما توافق. وفي الأوتوبايلوت الكامل، ينشر تلقائيًا بعد فترة ثقة تحددها أنت، وتقدر ترجّعه لوضع الموافقة في أي وقت.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q3">يشتغل على سلة وزد؟</summary>
+          <p data-i18n="faq.a3">سلة وزد في خطتي «نمو» و«وكالة»، ومعهما ووردبريس وشوبيفاي وويب فلو وجوست.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q4">محتاج أدوات تانية معاه؟</summary>
+          <p data-i18n="faq.a4">لا. الكلمات والترتيب والتدقيق والكتابة والنشر والمتابعة كلها جوه.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q5">امتى أشوف نتيجة؟</summary>
+          <p data-i18n="faq.a5">الإصلاحات التقنية تظهر في أسابيع، والمحتوى من 6 إلى 12 أسبوعًا حسب المنافسة. نعرض لك ما يتحرك كل أسبوع حتى لو الترتيب لم يتغيّر بعد.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q6">المحتوى ملكي؟ وبياناتي؟</summary>
+          <p data-i18n="faq.a6">المحتوى ملكك وتقدر تطلّعه في أي وقت. لا نستخدم بيانات موقعك في تدريب موديلات.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band" id="cta">
+    <div class="wrap cta-in">
+      <h2 data-i18n="cta.h2">سيب السيو علينا.<br>ورجّع وقتك للمنتج.</h2>
+      <div class="cta-actions">
+        <a class="btn btn-paper" href="#price" data-i18n="cta.btn">شوف الباقات</a>
+        <span class="cta-micro" data-i18n="cta.micro">14 يوم، بدون كارت</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJTYWRhcmEgU0VPIj4KICA8cmVjdCB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHJ4PSI4IiBmaWxsPSIjMTQxMjBGIi8+CiAgPHBhdGggZD0iTTkgMjEuNWMxLjYgMS4yIDMuNiAxLjkgNS44IDEuOSAyLjYgMCA0LjItMS4xIDQuMi0yLjggMC0xLjUtMS4xLTIuMy0zLjgtMi45bC0xLjQtLjNjLTMtLjYtNC42LTItNC42LTQuNUM5LjIgMTAgMTEuNyA4IDE1LjQgOGMyLjEgMCA0IC42IDUuNCAxLjZsLTEuNSAyLjZjLTEuMi0uOC0yLjUtMS4yLTQtMS4yLTIuMyAwLTMuNi45LTMuNiAyLjMgMCAxLjIuOSAxLjkgMy4yIDIuNGwxLjQuM2MzLjMuNyA1LjEgMi4yIDUuMSA0LjkgMCAzLjEtMi44IDUuMS02LjkgNS4xLTIuNiAwLTQuOS0uOC02LjUtMi4yeiIgZmlsbD0iI0Y3RjRFRSIvPgogIDxjaXJjbGUgY3g9IjI0IiBjeT0iOSIgcj0iMi42IiBmaWxsPSIjRDk2NDJFIi8+Cjwvc3ZnPgo=" alt="" width="22" height="22">
+      <span data-i18n="brand">صدارة <em>سيو</em></span>
+      <p data-i18n="foot.tag">أوتوبايلوت السيو بالعربي، لمن يبني منتجه لوحده.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4 data-i18n="foot.product">المنتج</h4>
+        <a href="#how" data-i18n="nav.how">كيف يعمل</a>
+        <a href="#does" data-i18n="nav.does">ما الذي يفعله</a>
+        <a href="#price" data-i18n="nav.price">الأسعار</a>
+      </div>
+      <div>
+        <h4 data-i18n="foot.company">الشركة</h4>
+        <a href="#faq" data-i18n="nav.faq">الأسئلة</a>
+        <a href="#" data-i18n="foot.contact">تواصل</a>
+        <a href="#" data-i18n="foot.privacy">الخصوصية</a>
+        <a href="/demo/app/" data-i18n="foot.studio">معاينة استوديو صدارة</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <span data-i18n="foot.place">القاهرة · الرياض</span>
+    <span class="ltr">© 2026 Sadara SEO</span>
+  </div>
+</footer>
+
+<script>
+/* Sadara SEO: landing page i18n and motion */
+const I18N = {
+  ar: {
+    "brand": "صدارة <em>سيو</em>",
+    "nav.how": "كيف يعمل",
+    "nav.does": "المنتج",
+    "nav.engines": "المحركات",
+    "nav.price": "الأسعار",
+    "nav.faq": "الأسئلة",
+    "nav.cta": "ابدأ التجربة",
+    "nav.lang": "EN",
+
+    "hero.eyebrow": "أوتوبايلوت السيو لمن يبني منتجه لوحده",
+    "hero.h1": "سيو يشتغل لوحده،<br>وأنت تبني المنتج.",
+    "hero.lead": "أضف موقعك، وصّل حساباته، وشغّل الأوتوبايلوت. صدارة تدقّق، تصلّح، تكتب، تنشر، وتتابع ظهورك في جوجل وإجابات المحركات الذكية، أسبوعًا بأسبوع، وبموافقتك قبل أي نشر.",
+    "hero.cta1": "شغّل الأوتوبايلوت",
+    "hero.cta2": "شوف خطوة بخطوة",
+    "hero.micro": "14 يوم تجربة · بدون كارت · عربي أولًا",
+
+    "panel.title": "الأوتوبايلوت",
+    "panel.on": "شغّال",
+    "panel.time": "آخر دورة: النهاردة 09:40",
+    "panel.scoreLabel": "ظهورك",
+    "panel.m1": "متوسط الترتيب",
+    "panel.m2": "ظهور",
+    "panel.m3": "إشارة",
+    "panel.queue": "إجراءات مستنية موافقتك",
+    "panel.q1": "صفحة مقارنة: منتجك مقابل البديل الأشهر",
+    "panel.q2": "إصلاح 14 صفحة بدون وصف",
+    "panel.q3": "llms.txt وبيانات منظّمة للمقالات",
+    "panel.t.content": "محتوى",
+    "panel.t.tech": "تقني",
+    "panel.t.done": "تم",
+    "panel.approve": "موافقة",
+    "panel.done": "نُفِّذ",
+    "panel.foot": "الدورة الجاية: بكرة 09:00 · 9 إجراءات في الخطة",
+
+    "strip.label": "يشتغل مع",
+
+    "prob.eyebrow": "المشكلة",
+    "prob.h2": "تعرف تبني. لا وقت لديك لتعرف كيف تُسوِّق.",
+    "prob.p1": "أدوات السيو تعطيك تقريرًا من 40 صفحة ثم تقول: اعمل خطة. والوكالة تأخذ آلافًا وتشرح لك لماذا نزل الترتيب. والوقت بين الاثنين هو وقت منتجك.",
+    "prob.p2": "وفي 2026 تغيّرت الحكاية أكثر: جزء من نقرات جوجل صار يأتي من إجابات الذكاء الاصطناعي، والعميل يسأل مساعدًا ذكيًا قبل أن يفتح جوجل أصلًا.",
+    "prob.s1": "من نقرات جوجل للموقع النموذجي صارت من ميزات الذكاء الاصطناعي",
+    "prob.s1src": "تحليل Search Engine Land لبيانات Search Console، ديسمبر 2026",
+    "prob.s2": "نمو حصة Reddit في استشهادات المحركات الذكية بين أكتوبر 2025 ويناير 2026",
+    "prob.s2src": "تحليل بيانات استشهادات، 2026",
+    "prob.s3": "وسيط سعر أول خطة في أداة سيو عالمية شهريًا، ولا تزال تحتاج من يشغّلها",
+    "prob.s3src": "مؤشر أسعار أدوات السيو، 2026",
+
+    "how.eyebrow": "كيف يعمل",
+    "how.h2": "أربع خطوات، ثم يسيب يدك.",
+    "how.lead": "مفيش لوحة أرقام تحتاج تتعلمها. فيه إجراءات واضحة وجملة واحدة لكل واحدة.",
+    "how.s1t": "اربط",
+    "how.s1": "موقعك، وSearch Console، ومتجرك أو نظام إدارة المحتوى. عشر دقايق، ونسحب اللي محتاجينه.",
+    "how.s2t": "خطّط",
+    "how.s2": "نقرأ كلماتك ومنافسيك ونخرج بخطة مكتوبة بالعربي: ما نصلحه، وما نكتبه، وما لا يستحق.",
+    "how.s3t": "شغّل",
+    "how.s3": "الأوتوبايلوت ينفّذ أسبوعًا بأسبوع. كل إجراء يصلك بجملة واحدة: وافق، عدّل، أو ارفض.",
+    "how.s4t": "تابع",
+    "how.s4": "ترتيبك في جوجل، ذكرك في إجابات المحركات الذكية، وما تغيّر، في تقرير واحد بدل لوحة أرقام.",
+
+    "does.eyebrow": "ما الذي يفعله",
+    "does.h2": "كل ما يفعله فريق سيو، في دورة واحدة.",
+    "does.c1t": "تدقيق تقني وإصلاح من نفس المكان",
+    "does.c1": "زحف كامل للموقع بما فيه الصفحات المبنية بالجافاسكربت: سرعة، روابط مكسورة، محتوى مكرر، بيانات منظّمة، خرائط موقع. الفرق إن الإصلاح يتم هنا، لا في تقرير.",
+    "does.c2t": "محتوى عربي بصوتك",
+    "does.c2": "مقالات وصفحات بالفصحى أو بلهجتك، مبنية على نية البحث العربي لا على ترجمة إنجليزية.",
+    "does.c3t": "صفحات SaaS التي تبيع",
+    "does.c3": "مقارنات، بدائل، تكاملات، حالات استخدام، وقاموس مصطلحات: الأنواع التي تجيب عملاء لا زيارات.",
+    "does.c4t": "ظهور في إجابات الذكاء الاصطناعي",
+    "does.c4": "نسأل المحركات التي يسألها عملاؤك، ونسجّل من ذُكر بدلًا منك، ونحوّل الفجوة إلى مهام.",
+    "does.c5t": "تهيئة تقنية للمحركات الذكية",
+    "does.c5": "بيانات منظّمة، ملف llms.txt، وضبط وصول الزواحف، بالأرقام لا بالتوصيات.",
+    "does.c6t": "روابط داخلية وتحديث القديم",
+    "does.c6": "نربط المقالات ببعضها، ونعيد تحديث الصفحات التي نزل ترتيبها بدل كتابة صفحة جديدة كل مرة.",
+    "does.c7t": "كل تغيير موثّق",
+    "does.c7": "سجل واضح: من فعل ماذا، ومتى، وما نتيجته. لا شيء يحدث من ورائك.",
+
+    "eng.eyebrow": "جوجل والمحركات الذكية",
+    "eng.h2": "محرّكان، وواجهة واحدة.",
+    "eng.p": "عميلك يسأل ChatGPT وPerplexity وGemini قبل أن يبحث. صدارة تعمل على الاثنين في الدورة نفسها: الصفحة التي تترتب في جوجل هي نفسها التي تُقتبس في الإجابة.",
+    "eng.q": "«إيه أفضل أداة سيو للسوق العربي؟»",
+    "eng.l1": "ذُكرتَ في",
+    "eng.l2": "المنافس الأول",
+    "eng.l3": "أقوى مصدر يُستشهد به",
+    "eng.of": "من 12 إجابة",
+    "eng.src": "صفحة مقارنة على موقعك",
+    "eng.note": "بيانات تجريبية للعرض",
+
+    "app.eyebrow": "التحكم",
+    "app.h2": "لا شيء يُنشر من غيرك.",
+    "app.p": "الأوتوبايلوت لا يفتح بابًا ويمشي. كل إجراء يصلك بجملة واضحة: ما سيتغيّر، على أي صفحات، ولماذا. توافق بضغطة، أو تعدّل بنفسك.",
+    "app.t1": "موافقة لكل دفعة تغييرات، لا لكل سطر",
+    "app.t2": "إيقاف فوري في أي وقت",
+    "app.t3": "سجل كامل لكل ما نُفِّذ",
+    "app.cardTitle": "مراجعة قبل النشر",
+    "app.wait": "مستنية موافقتك",
+    "app.cardText": "هنضيف وصف meta لـ 14 صفحة، ونحدّث عنوان 3 صفحات فيها كلمة «أسعار».",
+    "app.cardMeta": "التأثير المتوقع: +6% في نسبة النقر · لا صفحات ستُحذف",
+    "app.ok": "موافق",
+    "app.edit": "عدّل",
+    "app.no": "ارفض",
+
+    "price.eyebrow": "الأسعار",
+    "price.h2": "سعر مؤسس، لا سعر وكالة.",
+    "price.p1t": "بداية",
+    "price.p1s": "لموقع واحد وبداية هادئة",
+    "price.p2t": "نمو",
+    "price.p2s": "موقع واحد، أوتوبايلوت كامل",
+    "price.p3t": "وكالة",
+    "price.p3s": "لمن يدير أكثر من مشروع",
+    "price.per": "ر.س / شهر",
+    "price.badge": "الأكثر اختيارًا",
+    "price.f1": "تدقيق شهري كامل",
+    "price.f2": "4 مقالات في الشهر",
+    "price.f3": "متابعة ظهور المحركات الذكية",
+    "price.f4": "تقرير أسبوعي بالعربي",
+    "price.f5": "موافقة قبل كل نشر",
+    "price.g1": "كل ما في «بداية»",
+    "price.g2": "أوتوبايلوت أسبوعي كامل",
+    "price.g3": "12 مقالًا في الشهر",
+    "price.g4": "إصلاحات تقنية تلقائية",
+    "price.g5": "صفحات مقارنات وبدائل",
+    "price.g6": "متابعة يومية للترتيب",
+    "price.g7": "ربط نظام إدارة المحتوى",
+    "price.a1": "5 مواقع",
+    "price.a2": "هوية بيضاء للتقارير",
+    "price.a3": "موافقات متعددة المستخدمين",
+    "price.a4": "تصدير كل البيانات",
+    "price.cta": "ابدأ",
+    "price.cta2": "شغّل الأوتوبايلوت",
+    "price.cta3": "تواصل معنا",
+    "price.note": "الأسعار بالريال السعودي، وتُخصم 20% عند الدفع السنوي. الدفع بالجنيه المصري قريبًا.",
+
+    "faq.eyebrow": "الأسئلة",
+    "faq.h2": "اللي بيوقف الناس قبل ما تشترك.",
+    "faq.lead": "لو سؤالك مش هنا، اسألنا مباشرة.",
+    "faq.q1": "ده مش سبام؟",
+    "faq.a1": "لا. جوجل تمنع المحتوى المولَّد بكميات من غير قيمة. لذلك كل صفحة تُكتب على نية بحث حقيقية، بمراجعة منك، وبإيقاع بطيء مقصود.",
+    "faq.q2": "هو ينشر لوحده فعلًا؟",
+    "faq.a2": "في وضع الموافقة، نعم بعد ما توافق. وفي الأوتوبايلوت الكامل، ينشر تلقائيًا بعد فترة ثقة تحددها أنت، وتقدر ترجّعه لوضع الموافقة في أي وقت.",
+    "faq.q3": "يشتغل على سلة وزد؟",
+    "faq.a3": "سلة وزد في خطتي «نمو» و«وكالة»، ومعهما ووردبريس وشوبيفاي وويب فلو وجوست.",
+    "faq.q4": "محتاج أدوات تانية معاه؟",
+    "faq.a4": "لا. الكلمات والترتيب والتدقيق والكتابة والنشر والمتابعة كلها جوه.",
+    "faq.q5": "امتى أشوف نتيجة؟",
+    "faq.a5": "الإصلاحات التقنية تظهر في أسابيع، والمحتوى من 6 إلى 12 أسبوعًا حسب المنافسة. نعرض لك ما يتحرك كل أسبوع حتى لو الترتيب لم يتغيّر بعد.",
+    "faq.q6": "المحتوى ملكي؟ وبياناتي؟",
+    "faq.a6": "المحتوى ملكك وتقدر تطلّعه في أي وقت. لا نستخدم بيانات موقعك في تدريب موديلات.",
+
+    "cta.h2": "سيب السيو علينا.<br>ورجّع وقتك للمنتج.",
+    "cta.btn": "شوف الباقات",
+    "cta.micro": "14 يوم، بدون كارت",
+
+    "foot.tag": "أوتوبايلوت السيو بالعربي، لمن يبني منتجه لوحده.",
+    "foot.product": "المنتج",
+    "foot.company": "الشركة",
+    "foot.contact": "تواصل",
+    "foot.privacy": "الخصوصية",
+    "foot.studio": "معاينة استوديو صدارة",
+    "foot.place": "القاهرة · الرياض"
+  },
+
+  en: {
+    "brand": "Sadara <em>SEO</em>",
+    "nav.how": "How it works",
+    "nav.does": "What it does",
+    "nav.engines": "Engines",
+    "nav.price": "Pricing",
+    "nav.faq": "FAQ",
+    "nav.cta": "Start free",
+    "nav.lang": "ع",
+
+    "hero.eyebrow": "SEO autopilot for people who build alone",
+    "hero.h1": "SEO that runs itself.<br>You ship the product.",
+    "hero.lead": "Add your site, connect its accounts, switch on autopilot. Sadara audits, fixes, writes, publishes and tracks your visibility in Google and in AI answers, week after week, with your approval before anything goes live.",
+    "hero.cta1": "Turn on autopilot",
+    "hero.cta2": "See it step by step",
+    "hero.micro": "14-day trial · no card · Arabic first",
+
+    "panel.title": "Autopilot",
+    "panel.on": "Running",
+    "panel.time": "Last run: today 09:40",
+    "panel.scoreLabel": "Visibility",
+    "panel.m1": "avg. position",
+    "panel.m2": "appearances",
+    "panel.m3": "mentions",
+    "panel.queue": "Waiting for your approval",
+    "panel.q1": "Comparison page: you vs. the usual alternative",
+    "panel.q2": "Fix 14 pages missing a description",
+    "panel.q3": "llms.txt and structured data for articles",
+    "panel.t.content": "Content",
+    "panel.t.tech": "Technical",
+    "panel.t.done": "Done",
+    "panel.approve": "Approve",
+    "panel.done": "Shipped",
+    "panel.foot": "Next run: tomorrow 09:00 · 9 actions planned",
+
+    "strip.label": "Works with",
+
+    "prob.eyebrow": "The problem",
+    "prob.h2": "You know how to build. You have no time to learn marketing.",
+    "prob.p1": "SEO tools hand you a 40-page report and say: make a plan. An agency charges thousands and explains why rankings dropped. The time in between is your product's time.",
+    "prob.p2": "In 2026 it shifted further: a share of Google clicks now comes from AI answers, and your customer asks an assistant before they ever open Google.",
+    "prob.s1": "of a typical site's Google clicks now come from AI features",
+    "prob.s1src": "Search Engine Land analysis of Search Console data, December 2026",
+    "prob.s2": "growth in Reddit's share of AI citations between October 2025 and January 2026",
+    "prob.s2src": "Citation data analysis, 2026",
+    "prob.s3": "median first paid plan of a global SEO tool per month, still needing someone to run it",
+    "prob.s3src": "SEO tool pricing index, 2026",
+
+    "how.eyebrow": "How it works",
+    "how.h2": "Four steps, then it gets out of your way.",
+    "how.lead": "No dashboard to learn. Clear actions, one sentence each.",
+    "how.s1t": "Connect",
+    "how.s1": "Your site, Search Console, and your store or CMS. Ten minutes, and we pull what we need.",
+    "how.s2t": "Plan",
+    "how.s2": "We read your keywords and competitors and produce a written plan: what to fix, what to write, what to skip.",
+    "how.s3t": "Run",
+    "how.s3": "Autopilot executes week by week. Every action arrives as one sentence: approve, edit, or reject.",
+    "how.s4t": "Track",
+    "how.s4": "Your Google positions, your mentions in AI answers, and what changed, in one report instead of a dashboard.",
+
+    "does.eyebrow": "What it does",
+    "does.h2": "Everything an SEO team does, in one loop.",
+    "does.c1t": "Technical audit, fixed in place",
+    "does.c1": "A full crawl including JavaScript-rendered pages: speed, broken links, duplicates, structured data, sitemaps. The difference is the fix happens here, not in a report.",
+    "does.c2t": "Arabic content in your voice",
+    "does.c2": "Articles and pages in Modern Standard Arabic or your dialect, built on Arabic search intent rather than a translation of English.",
+    "does.c3t": "SaaS pages that sell",
+    "does.c3": "Comparisons, alternatives, integrations, use cases and a glossary, the page types that bring customers, not visits.",
+    "does.c4t": "Visibility in AI answers",
+    "does.c4": "We ask the engines your customers ask, record who got named instead of you, and turn the gap into tasks.",
+    "does.c5t": "Technical readiness for AI engines",
+    "does.c5": "Structured data, llms.txt, and crawler access, handled in the code, not recommended in a deck.",
+    "does.c6t": "Internal links and refreshes",
+    "does.c6": "We link articles to each other and refresh the pages that slipped, instead of writing a new one every time.",
+    "does.c7t": "Every change on record",
+    "does.c7": "A plain log: who did what, when, and what it moved. Nothing happens behind your back.",
+
+    "eng.eyebrow": "Google and AI engines",
+    "eng.h2": "Two engines, one interface.",
+    "eng.p": "Your customer asks ChatGPT, Perplexity and Gemini before they search. Sadara works both in the same loop: the page that ranks in Google is the page that gets quoted in the answer.",
+    "eng.q": "\"What is the best SEO tool for the Arabic market?\"",
+    "eng.l1": "You were named in",
+    "eng.l2": "Top competitor",
+    "eng.l3": "Strongest cited source",
+    "eng.of": "of 12 answers",
+    "eng.src": "a comparison page on your site",
+    "eng.note": "Sample data for preview",
+
+    "app.eyebrow": "Control",
+    "app.h2": "Nothing publishes without you.",
+    "app.p": "Autopilot doesn't open a door and walk away. Every action arrives in plain language: what changes, on which pages, and why. Approve in one tap, or edit it yourself.",
+    "app.t1": "One approval per batch of changes, not per line",
+    "app.t2": "Instant stop, any time",
+    "app.t3": "A complete log of everything shipped",
+    "app.cardTitle": "Review before publish",
+    "app.wait": "Waiting for you",
+    "app.cardText": "We'll add meta descriptions to 14 pages and update the title of 3 pages containing the word \"pricing\".",
+    "app.cardMeta": "Expected impact: +6% click-through · no pages removed",
+    "app.ok": "Approve",
+    "app.edit": "Edit",
+    "app.no": "Reject",
+
+    "price.eyebrow": "Pricing",
+    "price.h2": "Founder pricing, not agency pricing.",
+    "price.p1t": "Start",
+    "price.p1s": "One site, a quiet beginning",
+    "price.p2t": "Growth",
+    "price.p2s": "One site, full autopilot",
+    "price.p3t": "Agency",
+    "price.p3s": "For more than one project",
+    "price.per": "SAR / month",
+    "price.badge": "Most chosen",
+    "price.f1": "Full monthly audit",
+    "price.f2": "4 articles a month",
+    "price.f3": "AI engine visibility tracking",
+    "price.f4": "Weekly report in Arabic",
+    "price.f5": "Approval before every publish",
+    "price.g1": "Everything in Start",
+    "price.g2": "Full weekly autopilot",
+    "price.g3": "12 articles a month",
+    "price.g4": "Automatic technical fixes",
+    "price.g5": "Comparison and alternatives pages",
+    "price.g6": "Daily rank tracking",
+    "price.g7": "CMS integration",
+    "price.a1": "5 sites",
+    "price.a2": "White-label reports",
+    "price.a3": "Multi-user approvals",
+    "price.a4": "Full data export",
+    "price.cta": "Start",
+    "price.cta2": "Turn on autopilot",
+    "price.cta3": "Talk to us",
+    "price.note": "Prices in Saudi riyals, 20% off annual billing. Egyptian pound billing is coming.",
+
+    "faq.eyebrow": "FAQ",
+    "faq.h2": "What stops people before they sign up.",
+    "faq.lead": "If your question isn't here, ask us directly.",
+    "faq.q1": "Isn't this spam?",
+    "faq.a1": "No. Google penalises content mass-produced without value. Every page is written for real search intent, reviewed by you, at a deliberately slow pace.",
+    "faq.q2": "Does it really publish on its own?",
+    "faq.a2": "In approval mode, yes, once you approve. In full autopilot, it publishes automatically after a trust period you set, and you can switch back to approval mode any time.",
+    "faq.q3": "Does it work with Salla and Zid?",
+    "faq.a3": "Salla and Zid are on Growth and Agency, alongside WordPress, Shopify, Webflow and Ghost.",
+    "faq.q4": "Do I need other tools?",
+    "faq.a4": "No. Keywords, rankings, audits, writing, publishing and tracking are all inside.",
+    "faq.q5": "When will I see results?",
+    "faq.a5": "Technical fixes show in weeks; content in 6 to 12 weeks depending on competition. We show you what moved every week, even before rankings do.",
+    "faq.q6": "Do I own the content and data?",
+    "faq.a6": "The content is yours and you can export it any time. We don't train models on your site's data.",
+
+    "cta.h2": "Leave SEO to us.<br>Take your time back.",
+    "cta.btn": "See plans",
+    "cta.micro": "14 days, no card",
+
+    "foot.tag": "Arabic-first SEO autopilot, for people who build alone.",
+    "foot.product": "Product",
+    "foot.company": "Company",
+    "foot.contact": "Contact",
+    "foot.privacy": "Privacy",
+    "foot.studio": "Sadara Studio preview",
+    "foot.place": "Cairo · Riyadh"
+  }
+};
+
+const root = document.documentElement;
+const STORE = "sadara-seo-lang";
+let lang = "ar";
+try { lang = localStorage.getItem(STORE) || "ar"; } catch (e) {}
+
+function apply(l) {
+  const dict = I18N[l];
+  root.setAttribute("lang", l);
+  root.setAttribute("dir", l === "ar" ? "rtl" : "ltr");
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.getAttribute("data-i18n");
+    const val = dict[key];
+    if (typeof val !== "string") return;
+    if (val.indexOf("<") !== -1) el.innerHTML = val;
+    else el.textContent = val;
+  });
+  document.title = l === "ar"
+    ? "صدارة سيو · أوتوبايلوت السيو بالعربي"
+    : "Sadara SEO · Arabic-first SEO autopilot";
+  const meta = document.querySelector('meta[name="description"]');
+  if (meta) {
+    meta.setAttribute("content", l === "ar"
+      ? "صدارة سيو: أوتوبايلوت سيو بالعربي لمن يبني منتجه بنفسه. أضف موقعك، وصّل حساباته، وشغّل الأوتوبايلوت."
+      : "Sadara SEO: an Arabic-first SEO autopilot for founders. Add your site, connect it, switch on autopilot.");
+  }
+}
+
+apply(lang);
+
+const toggle = document.getElementById("langToggle");
+if (toggle) {
+  toggle.addEventListener("click", () => {
+    lang = lang === "ar" ? "en" : "ar";
+    try { localStorage.setItem(STORE, lang); } catch (e) {}
+    apply(lang);
+  });
+}
+
+/* sticky header hairline */
+const head = document.querySelector(".site-head");
+const onScroll = () => {
+  if (!head) return;
+  head.classList.toggle("stuck", window.scrollY > 8);
+};
+window.addEventListener("scroll", onScroll, { passive: true });
+onScroll();
+
+/* reveal on scroll */
+const targets = document.querySelectorAll(".section, .band, .cta-band, .strip, .hero-grid");
+targets.forEach((el) => el.classList.add("reveal"));
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+    });
+  }, { rootMargin: "0px 0px -8% 0px", threshold: 0.06 });
+  targets.forEach((el) => io.observe(el));
+} else {
+  targets.forEach((el) => el.classList.add("in"));
+}
+
+</script>
+</body>
 </html>

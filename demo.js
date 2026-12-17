@@ -1,6 +1,6 @@
 (function () {
     var K = 'sadara.trialUsed';
-    var S = { f: ['/demo/img/product-abaya.jpg', '/demo/img/look-abaya.jpg'], m: ['/demo/img/product-polo.jpg', '/demo/img/look-polo.jpg'] };
+    var S = { f: ['/demo/demo/demo/img/product-abaya.jpg', '/demo/demo/demo/img/look-abaya.jpg'], m: ['/demo/demo/demo/img/product-polo.jpg', '/demo/demo/demo/img/look-polo.jpg'] };
     function used() { try { return localStorage.getItem(K) === '1' || document.cookie.indexOf(K + '=') > -1; } catch (e) { return false; } }
     function mark() { try { localStorage.setItem(K, '1'); } catch (e) {} try { document.cookie = K + '=1; path=/; max-age=31536000; SameSite=Lax'; } catch (e) {} }
     function e(t, c, h) { var n = document.createElement(t); if (c) { n.className = c; } if (h) { n.innerHTML = h; } return n; }
