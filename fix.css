@@ -76,3 +76,7 @@ img, svg { max-width: 100%; }
     }
     .mobile-menu { padding-inline: 16px; }
 }
+
+/* demo build: the sample-garment pill gets its own row under the product name instead of
+   sitting on top of the SKU line (the picker is all samples in this demo, so the pill stays) */
+.pick .pick__badge--demo { position: static; align-self: flex-start; margin: 0 12px 10px; font-size: .64rem; padding: 2px 7px; }
